@@ -1,0 +1,38 @@
+Possíveis Melhorias Identificadas
+
+Mesmo funcionando corretamente, existem pontos de melhoria de UX que você pode mencionar no desafio.
+
+
+1. Mensagem de sucesso pouco visível
+
+A mensagem “Curso cadastrado com sucesso!” aparece no topo da tela, mas pode passar despercebida dependendo do tamanho da tela ou rolagem.
+
+
+Sugestão de melhoria:
+
+Exibir a mensagem mais próxima da lista
+
+Manter a mensagem visível por alguns segundos
+
+
+Adicionar animação ou destaque visual
+
+
+2. Falta de confirmação ao excluir curso
+
+Na tela existe o botão:
+
+EXCLUIR CURSO
+
+
+Possível problema:
+
+Se o sistema excluir o curso sem confirmação, o usuário pode apagar dados por engano.
+
+
+Sugestão de melhoria:
+
+Adicionar modal de confirmação:
+
+Tem certeza que deseja excluir este curso?
+[Cancelar] [Confirmar]
